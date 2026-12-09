@@ -1,20 +1,20 @@
 {
-  "name": "iopath",
-  "package": "iopath",
-  "version": "1.0.0",
-  "title": "مكتبة iopath — مكتبة iopath للغة APL للغة APL",
-  "description": "مكتبة iopath للغة APL. كلمات عربية للغة APL تلف حزمة iopath.",
-  "entry": "iopath_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iopath"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iopath"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iopath"
+ "name": "iopath",
+ "package": "iopath",
+ "version": "1.0.0",
+ "title": "مكتبة iopath للغة APL",
+ "description": "مكتبة iopath للغة APL. كلمات عربية للغة APL تلف حزمة iopath.",
+ "entry": "iopath_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iopath"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iopath"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iopath"
 }
